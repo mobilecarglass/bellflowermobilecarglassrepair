@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-SITEMAP: http://bellflowermobilecarglassrepair.com/sitemap.xml
+
+Sitemap: https://bellflowermobilecarglassrepair.com/sitemap.xml
